@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Narek’s Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <div class="nav-container">
+      <span class="logo">Narek Khachatryan </span>
+      <div class="nav-links">
+        <button onclick="scrollToSection('skills')">Skills</button>
+        <button onclick="scrollToSection('templates')">Templates</button>
+        <button onclick="scrollToSection('contact')">Contact</button>
+      </div>
+      <div class="nav-language">
+        <button onclick="setLanguage('hy')">Հայերեն</button>
+        <button onclick="setLanguage('en')">English</button>
+        <button onclick="setLanguage('ru')">Русский</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HEADER -->
+  <header>
+    <h1 id="header-title" class="color-text-anim">Բարի գալուստ իմ պորտֆոլիո!</h1>
+    <p id="header-desc" class="color-text-anim">Ես Նարեկ Խաչատրյանն եմ, 17 տարեկան, Web ծրագրավորող</p>
+  </header>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills">
+    <h2 id="skills-title" class="color-text-anim">Skills / Հմտություններ</h2>
+
+    <div class="skill">
+      <p>HTML</p>
+      <div class="skill-bar"><div class="skill-progress" style="width:100%">100%</div></div>
+    </div>
+    <div class="skill">
+      <p>CSS</p>
+      <div class="skill-bar"><div class="skill-progress" style="width:100%">100%</div></div>
+    </div>
+    <div class="skill">
+      <p>JavaScript</p>
+      <div class="skill-bar"><div class="skill-progress" style="width:100%">100%</div></div>
+    </div>
+    <div class="skill">
+      <p>English</p>
+      <div class="skill-bar"><div class="skill-progress" style="width:80%">80%</div></div>
+    </div>
+    <div class="skill">
+      <p>Հայերեն</p>
+      <div class="skill-bar"><div class="skill-progress" style="width:90%">90%</div></div>
+    </div>
+    <div class="skill">
+      <p>Русский</p>
+      <div class="skill-bar"><div class="skill-progress" style="width:80%">80%</div></div>
+    </div>
+  </section>
+
+  <!-- TEMPLATES SECTION -->
+  <section id="templates">
+    <h2 id="templates-title" class="color-text-anim">Templates / Կայքեր</h2>
+    <div class="card-container">
+      <div class="card">
+        <img src="images/b64a41ed-ad02-4486-a2eb-6bc5ea0312de-cover.png" alt="Web Site 1">
+        <div class="card-body"><p>Web Site 1</p></div>
+      </div>
+      <div class="card">
+        <img src="images/d70e1cdd-b844-4a41-a32c-e0a42c2d1db4.png" alt="Web Site 2">
+        <div class="card-body"><p>Web Site 2</p></div>
+      </div>
+      <div class="card">
+        <img src="images/design-a-modern-and-professional-clean-website-and-landing-page-ui-ux-figma.jpg" alt="Web Site 3">
+        <div class="card-body"><p>Web Site 3</p></div>
+      </div>
+      <div class="card">
+        <img src="images/jwlli7kl2opwafaupbqv.jpg" alt="Web Site 4">
+        <div class="card-body"><p>Web Site 4</p></div>
+      </div>
+      <div class="card">
+        <img src="images/original-8c9b5c3c7cae4869a28e8376d65c2274.jpg" alt="Web Site 5">
+        <div class="card-body"><p>Web Site 5</p></div>
+      </div>
+    </div>
+  </section>
+
+<section id="contact">
+  <h2 class="color-text-anim">Contact / Կապ</h2>
+  <div class="animated-contact">
+    <p>Telegram: @webdeveloper17</p>
+    <p>Email: khachatryannarek345@gmail.com</p> 
+    <p>Phone: +37444252828</p>
+    <p>Instagram: @xachat1yan9</p>
+  </div>
+</section>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
+
